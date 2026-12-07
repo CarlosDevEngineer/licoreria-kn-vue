@@ -1,10 +1,8 @@
 # Licorería Drew Grand Reserve (Vue + Node)
 
-Réplica del proyecto `licoreria-kn` desarrollada con **Vue 3 (Vite)** en el frontend y **Node/Express + PostgreSQL** en el backend, manteniendo la misma base de datos y el mismo diseño visual.
-
 ## Estructura
 - `frontend/` - App Vue 3 + Vite
-- `backend/` - API Express (misma lógica y BD del proyecto original)
+- `backend/` - API Express 
 - `BDD/` - Script SQL de la base de datos
 
 ## Requisitos
